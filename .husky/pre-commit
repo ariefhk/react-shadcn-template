@@ -1,0 +1,6 @@
+echo "🔍 Running lint-staged..."
+npx lint-staged
+
+echo
+echo "🏗️ Running build to check for errors..."
+npm run build:prod
